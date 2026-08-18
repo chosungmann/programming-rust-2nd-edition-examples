@@ -1,4 +1,8 @@
+
+
 # 프로그래밍 러스트: 빠르고 안전한 시스템 개발, 개정2판
+
+이 저장소에는 이 책의 예제 코드가 포함되어 있습니다.
 
 <p>
   <img alt="Front Cover" src="cover_front.png" style="height:350px;" />
